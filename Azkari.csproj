@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>Azkari</RootNamespace>
+    <AssemblyName>Azkari</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- seed adhkar shipped inside the exe; copied to %AppData%\Azkari on first run -->
+    <None Remove="azkar.seed.json" />
+    <EmbeddedResource Include="azkar.seed.json" />
+  </ItemGroup>
+
+</Project>

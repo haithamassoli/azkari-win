@@ -1,0 +1,7 @@
+<Application x:Class="Azkari.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnExplicitShutdown">
+    <!-- No StartupUri: the app lives in the tray, OnStartup builds it. -->
+    <Application.Resources />
+</Application>

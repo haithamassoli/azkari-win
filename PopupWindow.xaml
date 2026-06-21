@@ -1,0 +1,67 @@
+<Window x:Class="Azkari.PopupWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Topmost="True" ShowInTaskbar="False" ShowActivated="False" ResizeMode="NoResize"
+        SizeToContent="Height" Width="380" Opacity="0" FlowDirection="RightToLeft"
+        FontFamily="Segoe UI, Traditional Arabic, Tahoma">
+
+    <Window.Resources>
+        <Style x:Key="IconBtn" TargetType="Button">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="#CFD8DC" />
+            <Setter Property="Width" Value="26" />
+            <Setter Property="Height" Value="26" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="b" CornerRadius="13" Background="{TemplateBinding Background}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="b" Property="Background" Value="#33FFFFFF" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <!-- Margin leaves room for the drop shadow; this Border is what slides/fades in. -->
+    <Border CornerRadius="16" Margin="16" Padding="20,16" Background="#F2202028">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="22" ShadowDepth="0" Opacity="0.55" Color="Black" />
+        </Border.Effect>
+        <Border.RenderTransform>
+            <TranslateTransform x:Name="Slide" Y="0" />
+        </Border.RenderTransform>
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel>
+                <!-- header kept LTR so close/next sit on the left regardless of RTL content -->
+                <DockPanel LastChildFill="False" FlowDirection="LeftToRight">
+                    <Button x:Name="CloseBtn" Content="✕" Style="{StaticResource IconBtn}" DockPanel.Dock="Left" />
+                    <Button x:Name="NextBtn" Content="↻" Style="{StaticResource IconBtn}" DockPanel.Dock="Left" />
+                    <TextBlock Text="أَذْكَارِي" DockPanel.Dock="Right" Foreground="#9FA8DA"
+                               FontSize="12" VerticalAlignment="Center" />
+                </DockPanel>
+
+                <TextBlock x:Name="TextBlockMain" Foreground="White" FontSize="26" TextWrapping="Wrap"
+                           TextAlignment="Center" Margin="0,12,0,8" LineHeight="44"
+                           LineStackingStrategy="BlockLineHeight" Cursor="Hand" />
+
+                <TextBlock x:Name="TransBlock" Foreground="#90A4AE" FontSize="13" TextWrapping="Wrap"
+                           TextAlignment="Center" Margin="0,0,0,4" Visibility="Collapsed" />
+
+                <Border x:Name="TasbihChip" Visibility="Collapsed" HorizontalAlignment="Center"
+                        Background="#33FFFFFF" CornerRadius="15" Padding="16,6" Margin="0,10,0,0" Cursor="Hand">
+                    <TextBlock x:Name="TasbihText" Foreground="White" FontSize="16" FontWeight="SemiBold" />
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Border>
+</Window>

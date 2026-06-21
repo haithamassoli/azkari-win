@@ -1,0 +1,177 @@
+[
+  {
+    "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+    "translation": "Glory and praise be to Allah.",
+    "category": "general",
+    "count": 100,
+    "builtin": true
+  },
+  {
+    "text": "سُبْحَانَ اللَّهِ الْعَظِيمِ",
+    "translation": "Glory be to Allah, the Magnificent.",
+    "category": "general",
+    "count": 100,
+    "builtin": true
+  },
+  {
+    "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+    "translation": "Glory and praise be to Allah; glory be to Allah, the Magnificent.",
+    "category": "general",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+    "translation": "There is no god but Allah, alone, without partner; His is the dominion and His is the praise, and He is over all things capable.",
+    "category": "general",
+    "count": 100,
+    "builtin": true
+  },
+  {
+    "text": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+    "translation": "I seek the forgiveness of Allah and turn to Him in repentance.",
+    "category": "general",
+    "count": 100,
+    "builtin": true
+  },
+  {
+    "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+    "translation": "There is no might nor power except with Allah.",
+    "category": "general",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَٰهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ",
+    "translation": "Glory be to Allah; praise be to Allah; there is no god but Allah; and Allah is the Greatest.",
+    "category": "general",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَىٰ نَبِيِّنَا مُحَمَّدٍ",
+    "translation": "O Allah, send blessings and peace upon our Prophet Muhammad.",
+    "category": "general",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+    "translation": "Allah is sufficient for me; there is no god but Him; upon Him I rely, and He is the Lord of the Mighty Throne.",
+    "category": "general",
+    "count": 7,
+    "builtin": true
+  },
+  {
+    "text": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+    "translation": "All praise is due to Allah, Lord of the worlds.",
+    "category": "general",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ، وَأَعُوذُ بِكَ مِنَ النَّارِ",
+    "translation": "O Allah, I ask You for Paradise and seek refuge in You from the Fire.",
+    "category": "general",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
+    "translation": "I am pleased with Allah as Lord, with Islam as religion, and with Muhammad (peace be upon him) as Prophet.",
+    "category": "general",
+    "count": 3,
+    "builtin": true
+  },
+  {
+    "text": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+    "translation": "Glory and praise be to Allah by the number of His creation, by His pleasure, by the weight of His Throne, and by the ink of His words.",
+    "category": "general",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ",
+    "translation": "We have entered the morning and the dominion belongs to Allah; praise be to Allah; there is no god but Allah, alone, without partner.",
+    "category": "morning",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+    "translation": "O Allah, by You we enter the morning and the evening, by You we live and die, and to You is the resurrection.",
+    "category": "morning",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+    "translation": "Sayyid al-Istighfar: O Allah, You are my Lord; there is no god but You. You created me and I am Your servant; I keep Your covenant and promise as best I can. I seek refuge in You from the evil I have done; I acknowledge Your favour upon me and I confess my sin, so forgive me, for none forgives sins but You.",
+    "category": "morning",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "أَصْبَحْنَا عَلَىٰ فِطْرَةِ الْإِسْلَامِ، وَعَلَىٰ كَلِمَةِ الْإِخْلَاصِ، وَعَلَىٰ دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَىٰ مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+    "translation": "We have entered the morning upon the natural way of Islam, the word of sincere devotion, the religion of our Prophet Muhammad (peace be upon him), and the faith of our father Ibrahim, who was upright and submitting and was not of the polytheists.",
+    "category": "morning",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ",
+    "translation": "In the name of Allah, with whose name nothing on earth or in the heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
+    "category": "morning",
+    "count": 3,
+    "builtin": true
+  },
+  {
+    "text": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَٰهَ إِلَّا أَنْتَ",
+    "translation": "O Allah, grant me well-being in my body; O Allah, grant me well-being in my hearing; O Allah, grant me well-being in my sight. There is no god but You.",
+    "category": "morning",
+    "count": 3,
+    "builtin": true
+  },
+  {
+    "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+    "translation": "O Allah, I ask You for pardon and well-being in this world and the Hereafter.",
+    "category": "morning",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ",
+    "translation": "We have entered the evening and the dominion belongs to Allah; praise be to Allah; there is no god but Allah, alone, without partner.",
+    "category": "evening",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
+    "translation": "O Allah, by You we enter the evening and the morning, by You we live and die, and to You is the final return.",
+    "category": "evening",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+    "translation": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+    "category": "evening",
+    "count": 3,
+    "builtin": true
+  },
+  {
+    "text": "أَمْسَيْنَا عَلَىٰ فِطْرَةِ الْإِسْلَامِ، وَعَلَىٰ كَلِمَةِ الْإِخْلَاصِ، وَعَلَىٰ دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَىٰ مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+    "translation": "We have entered the evening upon the natural way of Islam, the word of sincere devotion, the religion of our Prophet Muhammad (peace be upon him), and the faith of our father Ibrahim, who was upright and submitting and was not of the polytheists.",
+    "category": "evening",
+    "count": null,
+    "builtin": true
+  },
+  {
+    "text": "اللَّهُمَّ مَا أَمْسَىٰ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ، فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
+    "translation": "O Allah, whatever blessing has come to me this evening, or to any of Your creation, is from You alone, without partner; to You is all praise and all thanks.",
+    "category": "evening",
+    "count": null,
+    "builtin": true
+  }
+]
